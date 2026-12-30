@@ -108,4 +108,13 @@ Instala las dependencias por separado en `backend/` y `frontend/` con `npm ci`. 
 cd backend && npm ci && npm run dev
 cd frontend && npm ci && npm run dev
 ```
+## 👥 Autores y colaboradores
 
+Proyecto desarrollado en equipo como parte del curso Integrador.
+
+- Jordin Hernandez 
+- Johan Hernandez
+- Peter Duarte
+- Andres Moreno
+- Jeison Castañeda
+- Gipsy Lopez
